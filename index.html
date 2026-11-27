@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <title>나영이를 도와주는 웹</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <h1>나영이를 도와주는 웹</h1>
+      <span class="count mono" id="count"></span>
+    </div>
+    <div class="controls">
+      <button id="add" class="primary" hidden>+ 추가</button>
+      <input id="q" type="search" placeholder="검색 — 제목, 캡션, 도메인, 태그" autocomplete="off">
+      <select id="sort" aria-label="정렬">
+        <option value="added">추가한 순</option>
+        <option value="new">최신순</option>
+        <option value="domain">도메인순</option>
+      </select>
+      <div class="seg" role="group" aria-label="보기">
+        <button data-view="grid" class="on" title="큰 그리드">▦</button>
+        <button data-view="dense" title="촘촘하게">▩</button>
+        <button data-view="list" title="목록">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="tags" id="tags" aria-label="분류"></nav>
+  <p id="ro" class="ro" hidden>보기 전용이에요. 추가·삭제는 맥에서 <b>start.command</b>로 열어서 하세요.</p>
+
+  <main>
+    <div id="grid" class="grid" data-view="grid"></div>
+    <p id="empty" class="empty" hidden>결과가 없어요.</p>
+  </main>
+
+  <dialog id="dlg">
+    <form method="dialog" id="form">
+      <h2 id="dlgTitle">링크 추가</h2>
+      <label>링크<input id="fUrl" type="text" placeholder="https://…" autocomplete="off"></label>
+      <label id="lTitle">제목<input id="fTitle" type="text" placeholder="비워두면 자동"></label>
+      <label>캡션<textarea id="fCaption" rows="3" placeholder="나중에 알아볼 수 있게 한 줄 메모"></textarea></label>
+      <label>분류<select id="fCat"></select></label>
+      <label id="lImg">미리보기 이미지 바꾸기<input id="fImg" type="file" accept="image/*"></label>
+      <p id="fMsg" class="msg"></p>
+      <div class="row">
+        <button type="button" id="fDel" class="danger" hidden>삭제</button>
+        <span class="grow"></span>
+        <button type="button" id="fCancel">취소</button>
+        <button type="submit" id="fSave" class="primary">저장</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="data/links.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
