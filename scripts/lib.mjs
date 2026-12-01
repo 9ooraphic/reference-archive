@@ -67,8 +67,11 @@ export async function getMeta(url) {
       title = meta(html, ['og:title']) || decode((html.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] || '').trim()) || title;
       description = meta(html, ['og:description']) || description;
       image = meta(html, ['og:image']) || image;
-      if (isPin) {
-        // 보드/핀 커버는 200px 로 너무 작음 → 화면 속 첫 핀 이미지를 736px 로
+      if (isPin && /\/pin\//.test(url)) {
+        // 개별 핀: og:image 가 그 핀의 이미지 → 크기만 736px 로
+        image = image.replace(/\/(?:\d+x(?:\d+)?|originals)\//, '/736x/').replace('/custom_covers/', '/736x/');
+      } else if (isPin) {
+        // 보드 커버는 200px 로 너무 작음 → 화면 속 첫 핀 이미지를 736px 로
         const pin = html.match(/https:\/\/i\.pinimg\.com\/(?:236x|474x|564x|736x)\/[^"' )]+/);
         if (pin) image = pin[0].replace(/\/(?:236x|474x|564x)\//, '/736x/');
       }
