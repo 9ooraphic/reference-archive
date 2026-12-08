@@ -1,5 +1,23 @@
 [
  {
+  "id": "a82e081993",
+  "url": "https://stickers.gallery/",
+  "domain": "stickers.gallery",
+  "note": "",
+  "title": "Stickers Gallery",
+  "description": "A hand-picked directory of cool stickers from the internet and the wild. From Ephemera, made by Monika Michalczyk.",
+  "thumb": "thumbs/a82e081993.jpg",
+  "caption": "인터넷과 현실에서 찾은 멋진 스티커를 손수 골라 모은 디렉토리. Monika Michalczyk의 Ephemera 프로젝트.",
+  "tags": [],
+  "category": "전시·아카이브",
+  "categoryBy": "me",
+  "captionBy": "ai",
+  "favorite": false,
+  "addedAt": "2026-12-08T06:33:37.814Z",
+  "fetched": true,
+  "error": ""
+ },
+ {
   "id": "1ac52a2703",
   "url": "https://concretedevice001.vercel.app/",
   "domain": "concretedevice001.vercel.app",
