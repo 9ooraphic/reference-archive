@@ -1,5 +1,25 @@
 [
  {
+  "id": "dff9641c86",
+  "url": "https://www.myfonts.com/products/black-vortex-311640",
+  "domain": "myfonts.com",
+  "note": "",
+  "title": "Vortex Black — MyFonts",
+  "description": "Welcome to MyFonts, the #1 place to download great @font-face webfonts and desktop fonts: classics (Baskerville, Futura, Garamond) alongside hot new fonts (TT Fellows, Hernandez Bros,Phonk Sans).",
+  "thumb": "thumbs/dff9641c86.jpg",
+  "caption": "모서리가 울퉁불퉁하게 깎인 굵은 디스플레이 서체 Vortex Black (Vortex Font Test Pilot Collective).",
+  "tags": [],
+  "category": "폰트",
+  "categoryBy": "me",
+  "captionBy": "ai",
+  "favorite": false,
+  "addedAt": "2026-12-09T07:58:48.052Z",
+  "fetched": true,
+  "error": "",
+  "thumbSource": "specimen",
+  "thumbV": 1796803257335
+ },
+ {
   "id": "db12e41852",
   "url": "https://www.myfonts.com/products/logo-hemicube-242951",
   "domain": "myfonts.com",
@@ -7,7 +27,7 @@
   "title": "Hemicube — MyFonts",
   "description": "Welcome to MyFonts, the #1 place to download great @font-face webfonts and desktop fonts: classics (Baskerville, Futura, Garamond) alongside hot new fonts (TT Fellows, Hernandez Bros,Phonk Sans).",
   "thumb": "thumbs/db12e41852.jpg",
-  "caption": "넓은 자간에 각진 모서리를 가진 디스플레이 서체 Hemicube (Måns Grebäck). 육면체 로고 모양이 인상적.",
+  "caption": "육각형 안에 글자가 들어간 디스플레이 서체 Hemicube Logo (Måns Grebäck). 각진 육면체 로고 모양이 인상적.",
   "tags": [],
   "category": "폰트",
   "categoryBy": "me",
@@ -15,7 +35,9 @@
   "favorite": false,
   "addedAt": "2026-12-09T07:58:00.247Z",
   "fetched": true,
-  "error": ""
+  "error": "",
+  "thumbSource": "specimen",
+  "thumbV": 1796803251822
  },
  {
   "id": "a82e081993",

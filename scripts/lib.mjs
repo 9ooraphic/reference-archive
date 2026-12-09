@@ -132,6 +132,13 @@ export async function buildItem(url, { caption = '', category = '', title = '' }
     if (m.status >= 400) rec.error = `HTTP ${m.status}`;
     rec.thumb = await saveImage(m.image, id).catch(() => '');
   } catch (e) { rec.error = String(e.message || e).slice(0, 80); }
+  // MyFonts 서체 페이지: 서체 이름 + 샘플 문구 영역을 캡처해 미리보기로 사용
+  if (/myfonts\.com\/products\//.test(url)) {
+    if (!category) { rec.category = '폰트'; rec.categoryBy = 'auto'; }
+    const { captureSpecimen } = await import('./specimen.mjs');
+    const t = await captureSpecimen(url, id);
+    if (t) { rec.thumb = t; rec.thumbSource = 'specimen'; }
+  }
   // 로그인 벽이 있는 핀터레스트/인스타는 스크린샷이 의미 없으므로 제외
   if (!rec.thumb && !/pinterest\.|instagram\.com/.test(url) && rec.error === '') {
     rec.thumb = await screenshot(url, id);
